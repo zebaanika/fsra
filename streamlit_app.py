@@ -1258,7 +1258,7 @@ def page_auth():
                 <li>🥗&nbsp; Varied 7-day meal plans that fit your budget</li>
                 <li>📈&nbsp; Track your risk over time</li>
               </ul>
-              <span class="tag">SDG 3 · Good Health and Well-being</span>
+         
             </div>
             """,
             unsafe_allow_html=True,
