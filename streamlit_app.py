@@ -1246,26 +1246,24 @@ def page_auth():
     left, right = st.columns([1.1, 1], gap="large")
     with left:
         st.markdown(
-            """
-            <div class="auth-hero">
-              <div style="display:flex; align-items:center; gap:16px;">
-  <div class="logo">🍚</div>
-  <div style="font-size:1.8rem; font-weight:800; letter-spacing:.01em; color:#fff;">NutriGuard</div>
+    """
+<div class="auth-hero">
+<div style="display:flex; align-items:center; gap:16px;">
+<div class="logo">🍚</div>
+<div style="font-size:1.8rem; font-weight:800; letter-spacing:.01em; color:#fff;">NutriGuard</div>
 </div>
-              <div class="a-title">Food Security<br>Risk Assessment</div>
-              <div class="a-sub">Check your household's risk of malnutrition, understand what drives it
-              and plan affordable, nutritious meals for the week.</div>
-              <ul>
-                <li>📝&nbsp; Answer a short form about your household</li>
-                <li>🧠&nbsp; See which factors drive your result</li>
-                <li>🥗&nbsp; Varied 7-day meal plans that fit your budget</li>
-                <li>📈&nbsp; Track your risk over time</li>
-              </ul>
-         
-            </div>
-            """,
-            unsafe_allow_html=True,
-        )
+<div class="a-title">Food Security<br>Risk Assessment</div>
+<div class="a-sub">Check your household's risk of malnutrition, understand what drives it and plan affordable, nutritious meals for the week.</div>
+<ul>
+<li>📝&nbsp; Answer a short form about your household</li>
+<li>🧠&nbsp; See which factors drive your result</li>
+<li>🥗&nbsp; Varied 7-day meal plans that fit your budget</li>
+<li>📈&nbsp; Track your risk over time</li>
+</ul>
+</div>
+""",
+    unsafe_allow_html=True,
+)
     with right:
         with st.container(border=True):
             st.markdown("### Welcome 👋")
