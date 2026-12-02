@@ -1248,7 +1248,7 @@ def page_auth():
         st.markdown(
             """
             <div class="auth-hero">
-              <div class="logo"> 🍚 NutriGuard</div>
+              <div class="logo">🍚<br>NutriGuard</div>
               <div class="a-title">Food Security<br>Risk Assessment</div>
               <div class="a-sub">Check your household's risk of malnutrition, understand what drives it
               and plan affordable, nutritious meals for the week.</div>
