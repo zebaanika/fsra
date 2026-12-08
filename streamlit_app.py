@@ -145,7 +145,8 @@ MEAL_SPLIT = {  # share of each food category eaten at (breakfast, lunch, dinner
 MEALS = [("Breakfast", "🌅"), ("Lunch", "☀️"), ("Dinner", "🌙")]
 
 # ------------------------------------------------------------ upload columns
-CANON = [
+#Defines the standard column names.
+CANON = [                          
     "household_size", "monthly_income", "food_expenditure", "meals_per_day",
     "dietary_diversity", "employment", "child_under5", "food_access",
 ]
@@ -181,7 +182,8 @@ COLUMN_GUIDE = pd.DataFrame(
     ],
     columns=["Column", "Needed?", "Allowed values"],
 )
-ALIASES = {
+# alternative names
+ALIASES = {                                               
     "id": "household_id", "hh_id": "household_id", "hhid": "household_id", "hid": "household_id",
     "hh_size": "household_size", "family_size": "household_size", "household_members": "household_size", "members": "household_size",
     "hhsize": "household_size", "hv009": "household_size", "hsize": "household_size",
