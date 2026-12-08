@@ -1,14 +1,4 @@
-"""Food Security & Malnutrition Risk Prediction (SDG 3) - Streamlit app.
-
-How it works
- * After login the user first sees ONLY an upload screen.
- * They upload a raw survey CSV. The app asks them to match the columns it needs,
-   ignores every other column, cleans the rows (nulls, wrong values, duplicates) using the
-   training data, scores every household with the trained model and explains it with SHAP.
- * Every upload is saved in the database. On the next login the latest upload loads
-   automatically, and the user can upload new data at any time.
- * Every page (Home, Households, Risk Factors, Food, Meals, Trends, Dashboard, Report)
-   works from the uploaded data.
+"""Food Security & Malnutrition Risk Prediction  - Streamlit app.
 
 Files read from the repository root (created by the Colab notebook):
  * model.pkl        trained model bundle: {"model", "columns", "label_map"}   (required)
